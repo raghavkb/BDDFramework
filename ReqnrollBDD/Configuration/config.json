@@ -1,0 +1,12 @@
+﻿{
+  "TestSettings": {
+    "Environment": "QA",
+    "Browser": "chrome",
+    "BaseUrl": "https://demoqa.com/",
+    "ImplicitWait": 5,
+    "ExplicitWait": 20,
+    "Headless": false,
+    "ScreenshotOnEachStep": true,
+    "ScreenshotOnFailure": true
+  }
+}
