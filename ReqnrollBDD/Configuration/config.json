@@ -2,11 +2,15 @@
   "TestSettings": {
     "Environment": "QA",
     "Browser": "chrome",
-    "BaseUrl": "https://demoqa.com/",
+    "BaseUrl": {
+      "QA": "https://demoqa.com/"
+    },
     "ImplicitWait": 5,
     "ExplicitWait": 20,
     "Headless": false,
     "ScreenshotOnEachStep": true,
-    "ScreenshotOnFailure": true
+    "ScreenshotOnFailure": true,
+    "TestResultsPath": "../../../",
+    "TestResultsFolder": "Reports/TestResults"
   }
 }
